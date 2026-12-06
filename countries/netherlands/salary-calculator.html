@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-KTM9MMNVVM"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-KTM9MMNVVM');
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netherlands Salary Calculator 2026 | GlobalNRI</title>
+    <meta name="description"
+        content="Estimate your Netherlands gross to net salary for 2026, including optional 30% ruling. Compare with the official thetax.nl salary calculator.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="../../style.css">
+    <style>
+        .calculator-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+        .calculator-field { display: flex; flex-direction: column; gap: 7px; }
+        .calculator-field label { font-weight: 600; color: var(--color-primary-dark); }
+        .calculator-field input, .calculator-field select { width: 100%; padding: 12px; border: 1px solid #ccd3da; border-radius: 6px; background: #fff; color: #2e2e2e; }
+        .calculator-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
+        .calculator-button { border: 0; border-radius: 6px; padding: 12px 18px; background: var(--color-primary); color: #fff; font-weight: 600; cursor: pointer; }
+        .calculator-button.secondary { background: #fff; color: var(--color-primary-dark); border: 1px solid var(--color-primary); text-decoration: none; }
+        .calculator-results { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 14px; margin-top: 22px; }
+        .result-card { background: #f7fafc; border-top: 4px solid var(--color-primary); border-radius: 6px; padding: 16px; }
+        .result-card strong { display: block; color: var(--color-primary-dark); font-size: 1.35rem; }
+        .calculator-note { margin-top: 18px; padding: 14px 16px; background: #fff7e8; border-left: 4px solid var(--color-accent); }
+        .external-calculator { margin: 25px 0; padding: 20px; background: #eef6fc; border-radius: 6px; }
+    </style>
+</head>
+
+<body>
+    <div data-include="../../includes/navbar.html"></div>
+    <div class="breadcrumb" data-breadcrumb></div>
+
+    <section class="content">
+        <h1>Netherlands Salary Calculator</h1>
+        <p>
+            Estimate a Dutch gross-to-net salary and compare the result with or without the 30% ruling.
+            Enter a monthly or annual gross salary, then calculate. This quick estimate does not replace
+            payroll or tax advice.
+        </p>
+
+        <div class="external-calculator">
+            <h2>More detailed official-style calculator</h2>
+            <p>For a more detailed calculation with current tax settings, payroll options and allowances, use:</p>
+            <p><a href="https://thetax.nl/" target="_blank" rel="noopener"><strong>thetax.nl — Dutch Salary Calculator →</strong></a></p>
+        </div>
+
+        <div class="card">
+            <h2>Salary Details</h2>
+            <div class="calculator-grid">
+                <div class="calculator-field">
+                    <label for="salaryAmount">Gross Salary</label>
+                    <input id="salaryAmount" type="number" min="0" step="100" value="60000">
+                </div>
+                <div class="calculator-field">
+                    <label for="salaryPeriod">Salary period</label>
+                    <select id="salaryPeriod">
+                        <option value="annual">Annual</option>
+                        <option value="monthly">Monthly</option>
+                    </select>
+                </div>
+                <div class="calculator-field">
+                    <label for="ruling">30% ruling</label>
+                    <select id="ruling">
+                        <option value="no">Not applicable</option>
+                        <option value="yes">Applicable</option>
+                    </select>
+                </div>
+                <div class="calculator-field">
+                    <label for="holidayAllowance">Holiday allowance</label>
+                    <select id="holidayAllowance">
+                        <option value="none">Not included / separate</option>
+                        <option value="8">Included (8%)</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="calculator-actions">
+                <button class="calculator-button" id="calculateSalary" type="button">Calculate Salary</button>
+                <a class="calculator-button secondary" href="https://thetax.nl/" target="_blank" rel="noopener">Calculate on thetax.nl</a>
+            </div>
+
+            <div class="calculator-results" id="calculatorResults" aria-live="polite">
+                <div class="result-card">Gross annual salary<strong id="grossAnnual">€60,000</strong></div>
+                <div class="result-card">Estimated annual tax<strong id="annualTax">€—</strong></div>
+                <div class="result-card">Estimated net annual<strong id="netAnnual">€—</strong></div>
+                <div class="result-card">Estimated net monthly<strong id="netMonthly">€—</strong></div>
+            </div>
+
+            <p class="calculator-note" id="calculatorNote">
+                Estimate: uses simplified 2026-style Dutch wage-tax brackets and does not include health insurance,
+                pension contributions, benefits, tax credits or individual circumstances.
+            </p>
+        </div>
+
+        <h2>How the 30% Ruling Affects Your Salary</h2>
+        <ul class="custom-bullets">
+            <li>The 30% ruling may allow 30% of gross salary to be tax-free if eligibility is approved.</li>
+            <li>Only 70% of qualifying taxable salary is treated in simplified tax calculations.</li>
+            <li>The ruling must be agreed by the employer and Dutch Tax Administration before payroll is processed.</li>
+            <li>Eligibility, salary thresholds, partial rulings and current percentages should be confirmed for the relevant year.</li>
+        </ul>
+
+        <h2>What This Calculator Includes and Excludes</h2>
+        <div class="card">
+            <ul class="custom-bullets">
+                <li><strong>Included:</strong> monthly or annual gross salary and simplified progressive wage tax.</li>
+                <li><strong>Optional:</strong> a 30% ruling approximation and 8% holiday allowance adjustment.</li>
+                <li><strong>Excluded:</strong> health insurance, pension, taxable benefits, employee tax credits, box 2/3 income and special deductions.</li>
+                <li><strong>Result:</strong> a planning estimate only. Use <a href="https://thetax.nl/" target="_blank" rel="noopener">thetax.nl</a> or a Dutch payroll adviser for a detailed salary calculation.</li>
+            </ul>
+        </div>
+
+        <h2>Example</h2>
+        <table>
+            <tr><th>Salary type</th><th>Annual gross</th><th>Planning estimate</th></tr>
+            <tr><td>Without 30% ruling</td><td>€60,000</td><td>Approximately €42,000–€46,000 net</td></tr>
+            <tr><td>With 30% ruling</td><td>€60,000</td><td>Approximately €48,000–€52,000 net</td></tr>
+        </table>
+
+        <section class="related-section">
+            <h2>Related Pages</h2>
+            <div class="related-links" data-related-links></div>
+        </section>
+    </section>
+
+    <footer>
+        © 2026 GlobalNRI | Netherlands Salary Calculator
+    </footer>
+
+    <script src="../../js/include-loader.js"></script>
+    <script src="../../js/nav-helper.js"></script>
+    <script>
+        function formatEuro(value) {
+            return new Intl.NumberFormat('en-NL', {
+                style: 'currency',
+                currency: 'EUR',
+                maximumFractionDigits: 0
+            }).format(Math.max(0, value));
+        }
+
+        function calculateProgressiveTax(taxableIncome) {
+            // Simplified planning estimate using broad 2026-style two-band wage-tax brackets.
+            // Actual tax rates, tax credits and social contributions vary by year and circumstance.
+            const firstBracket = 42000;
+            const firstRate = 0.378;
+            const secondRate = 0.495;
+            if (taxableIncome <= firstBracket) return taxableIncome * firstRate;
+            return firstBracket * firstRate + (taxableIncome - firstBracket) * secondRate;
+        }
+
+        function calculateSalary() {
+            const amount = Math.max(0, Number(document.getElementById('salaryAmount').value) || 0);
+            const period = document.getElementById('salaryPeriod').value;
+            const ruling = document.getElementById('ruling').value;
+            const holidayAllowance = document.getElementById('holidayAllowance').value;
+
+            let annualGross = period === 'monthly' ? amount * 12 : amount;
+            if (holidayAllowance === '8') annualGross *= 1.08;
+
+            const taxableIncome = ruling === 'yes' ? annualGross * 0.70 : annualGross;
+            const estimatedTax = calculateProgressiveTax(taxableIncome);
+            const netAnnual = annualGross - estimatedTax;
+            const netMonthly = netAnnual / 12;
+
+            document.getElementById('grossAnnual').textContent = formatEuro(annualGross);
+            document.getElementById('annualTax').textContent = formatEuro(estimatedTax);
+            document.getElementById('netAnnual').textContent = formatEuro(netAnnual);
+            document.getElementById('netMonthly').textContent = formatEuro(netMonthly);
+            document.getElementById('calculatorNote').textContent = ruling === 'yes'
+                ? 'Estimate: 30% ruling is simplified as 70% taxable salary. This is a planning estimate and not a payroll calculation.'
+                : 'Estimate: uses simplified 2026-style Dutch wage-tax brackets and does not include health insurance, pension contributions, benefits, tax credits or individual circumstances.';
+        }
+
+        document.getElementById('calculateSalary').addEventListener('click', calculateSalary);
+        document.getElementById('salaryAmount').addEventListener('keydown', function (event) {
+            if (event.key === 'Enter') calculateSalary();
+        });
+        calculateSalary();
+    </script>
+</body>
+
+</html>

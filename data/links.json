@@ -40,7 +40,8 @@
                 "countries/netherlands/salary.html",
                 "countries/netherlands/cost-of-living.html",
                 "countries/netherlands/parents-guide.html",
-                "countries/netherlands/almere.html"
+                "countries/netherlands/almere.html",
+                "countries/netherlands/buying-a-car.html"
             ]
         },
         "countries/netherlands/house-buying.html": {
@@ -116,6 +117,20 @@
                 "countries/netherlands/house-buying.html",
                 "countries/netherlands/salary.html",
                 "countries/netherlands/cost-of-living.html"
+            ]
+        },
+        "countries/netherlands/indian-citizenship-pros-cons.html": {
+            "breadcrumb": [
+                "Home",
+                "Countries",
+                "Netherlands",
+                "Dutch Citizenship for Indian Citizens"
+            ],
+            "title": "Dutch Citizenship for Indian Citizens",
+            "related": [
+                "countries/netherlands/dutch-citizenship.html",
+                "countries/netherlands/visa.html",
+                "countries/netherlands/index.html"
             ]
         },
         "countries/netherlands/visa.html": {
@@ -204,7 +219,8 @@
                 "countries/netherlands/salary.html",
                 "countries/netherlands/house-buying.html",
                 "countries/netherlands/visa.html",
-                "countries/netherlands/second-house-buying.html"
+                "countries/netherlands/second-house-buying.html",
+                "countries/netherlands/buying-a-car.html"
             ]
         },
         "countries/netherlands/paperwork-timeline.html": {
@@ -274,8 +290,24 @@
             "title": "Public Transport",
             "related": [
                 "countries/netherlands/cost-of-living.html",
+                "countries/netherlands/buying-a-car.html",
                 "countries/netherlands/saving-money.html",
                 "countries/netherlands/salary.html"
+            ]
+        },
+        "countries/netherlands/buying-a-car.html": {
+            "breadcrumb": [
+                "Home",
+                "Countries",
+                "Netherlands",
+                "Buying a Car"
+            ],
+            "title": "Buying a Car",
+            "related": [
+                "countries/netherlands/cost-of-living.html",
+                "countries/netherlands/public-transport.html",
+                "countries/netherlands/saving-money.html",
+                "countries/netherlands/house-buying.html"
             ]
         },
         "countries/netherlands/expat-5-year-map.html": {
@@ -602,6 +634,7 @@
         "House Selling": "house-selling.html",
         "Buying a Second House": "second-house-buying.html",
         "Dutch Citizenship": "dutch-citizenship.html",
+        "Dutch Citizenship for Indian Citizens": "indian-citizenship-pros-cons.html",
         "Visa & Immigration": "visa.html",
         "Salary & Taxes": "salary.html",
         "Cost of Living": "cost-of-living.html",
@@ -620,6 +653,7 @@
         "Housing & Buying": "house-buying.html",
         "Daycare & Childcare": "daycare-childcare.html",
         "SaveMoney & Groceries": "save-money-groceries.html",
-        "Almere": "almere.html"
+        "Almere": "almere.html",
+        "Buying a Car": "buying-a-car.html"
     }
 }
