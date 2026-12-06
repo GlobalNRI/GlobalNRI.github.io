@@ -53,11 +53,13 @@
             ],
             "title": "House Buying",
             "related": [
+                "countries/netherlands/house-rent.html",
                 "countries/netherlands/second-house-buying.html",
                 "countries/netherlands/house-selling.html",
                 "countries/netherlands/cost-of-living.html",
                 "countries/netherlands/salary.html",
-                "countries/netherlands/visa.html"
+                "countries/netherlands/visa.html",
+                "countries/netherlands/house-rent.html"
             ]
         },
         "countries/netherlands/house-selling.html": {
@@ -631,6 +633,7 @@
         "Countries": "../../countries.html",
         "Netherlands": "index.html",
         "House Buying": "house-buying.html",
+        "House Rent": "house-rent.html",
         "House Selling": "house-selling.html",
         "Buying a Second House": "second-house-buying.html",
         "Dutch Citizenship": "dutch-citizenship.html",
